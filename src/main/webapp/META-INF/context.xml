@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context path="/ch13_1">
+    <Resource name="jdbc/neondb" auth="Container"
+              driverClassName="org.postgresql.Driver"
+              url="jdbc:postgresql://ep-icy-sunset-adfhomdo-pooler.c-2.us-east-1.aws.neon.tech/neondb?sslmode=require&amp;channel_binding=require"
+              username="neondb_owner" password="npg_p73HJlPxtLZR"
+              maxActive="100" maxIdle="30" maxWait="10000"
+              logAbandoned="true" removeAbandoned="true"
+              removeAbandonedTimeout="60" type="javax.sql.DataSource" />
+</Context>
